@@ -6,4 +6,4 @@ Preview images for the furniture shop of `hobbs_housing` (RedM).
 
 Every release has its own tag and is never changed afterwards. A script version always points to one tag:
 
-    https://cdn.jsdelivr.net/gh/Hobbs-Afterdark/furniture-images@1.0.0/props/<model>.avif
+    https://cdn.jsdelivr.net/gh/Hobbs-Afterdark/furniture-images@1.1.0/props/<model>.avif
